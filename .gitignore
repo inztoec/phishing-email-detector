@@ -1,0 +1,13 @@
+# Virtual Environment
+venv/
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Transformers library caches and results
+results/
+logs/
